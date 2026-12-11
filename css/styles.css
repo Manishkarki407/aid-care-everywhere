@@ -1951,7 +1951,7 @@ img.team-card__photo { border: 0; }   /* real photos don't need the dashed outli
 /* Nepal crisis poster background only */
 .crisis-poster.nepal-poster {
   background-image: url("../images/nepal%20crisis.jpeg");
-  background-size: cover;
+  background-size: 100% 100%;
   background-position: center;
   background-repeat: no-repeat;
 }
