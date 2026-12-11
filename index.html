@@ -9,7 +9,7 @@
 
   <meta name="description" content="Learn about the world's major humanitarian crises and find official, trusted ways to help.">
 
-  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/logo.jpeg" type="image/jpeg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,6 +18,92 @@
 
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/script.js" defer></script>
+
+  <style>
+    /* Website logo */
+    .brand__logo,
+    .footer-brand__logo {
+      display: block;
+      width: 80px;
+      height: 80px;
+      background-image: url("images/logo.jpeg");
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-color: transparent;
+      border: none;
+      flex-shrink: 0;
+    }
+
+    /* Nepal crisis poster */
+    .poster__media.art-1 {
+      background-image: url("images/nepal%20crisis.jpeg");
+      background-size: 100% 100%;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .bg-layer.art-1 {
+      background-image: url("images/nepal%20crisis.jpeg");
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* Awareness posters */
+    .crisis-poster {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      padding: 30px;
+    }
+
+    .crisis-poster h3 {
+      font-size: clamp(30px, 4vw, 55px);
+      font-weight: 800;
+      line-height: 1.1;
+      margin: 15px 0;
+    }
+
+    .crisis-poster p {
+      font-size: 16px;
+      line-height: 1.6;
+      max-width: 300px;
+    }
+
+    .crisis-poster .poster-slogan {
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    .poster__media.art-2 {
+      background: linear-gradient(145deg, #522020, #a34d37, #29201c);
+    }
+
+    .poster__media.art-3 {
+      background: linear-gradient(145deg, #183c30, #50774c, #192d24);
+    }
+
+    .poster__media.art-4 {
+      background: linear-gradient(145deg, #183b58, #497f9b, #172c40);
+    }
+
+    .poster__media.art-5 {
+      background: linear-gradient(145deg, #493125, #ad7951, #35241d);
+    }
+
+    @media (max-width: 600px) {
+      .brand__logo,
+      .footer-brand__logo {
+        width: 65px;
+        height: 65px;
+      }
+    }
+  </style>
 </head>
 
 <body id="top">
@@ -26,58 +112,69 @@
 
   <!-- HEADER -->
   <header class="site-header">
+
     <div class="container header-inner">
 
       <a class="brand" href="index.html"
          aria-label="AID-CARE-EVERYWHERE, home">
+
         <span class="brand__logo" aria-hidden="true"></span>
-        <span class="brand__name">AID-CARE-EVERYWHERE</span>
+
+        <span class="brand__name">
+          AID-CARE-EVERYWHERE
+        </span>
+
       </a>
 
       <nav class="main-nav" aria-label="Main">
+
         <ul>
+
           <li>
             <a class="nav-link" href="index.html"
-               aria-current="page">Home</a>
+               aria-current="page">
+              Home
+            </a>
           </li>
+
           <li>
             <a class="nav-link" href="current-crises.html">
               Current Crises
             </a>
           </li>
+
           <li>
             <a class="nav-link" href="how-to-help.html">
               How to Help
             </a>
           </li>
+
           <li>
             <a class="nav-link" href="about.html">
               About Us
             </a>
           </li>
+
         </ul>
+
       </nav>
 
     </div>
+
   </header>
 
   <main id="main">
 
-    <!-- FEATURED CRISES CAROUSEL -->
+    <!-- FEATURED CRISES -->
     <section class="carousel-section on-dark"
              id="featured"
              aria-roledescription="carousel"
              aria-labelledby="featured-title">
 
-      <!-- Carousel background -->
+      <!-- CAROUSEL BACKGROUNDS -->
       <div class="carousel-bg" aria-hidden="true">
 
-        <div class="bg-layer art-1 is-active"
-             style="background-image: url('images/nepal%20crisis.jpeg');
-                    background-size: cover;
-                    background-position: center;">
-        </div>
-
+        <div class="bg-layer art-1 is-active"></div>
         <div class="bg-layer art-2"></div>
         <div class="bg-layer art-3"></div>
         <div class="bg-layer art-4"></div>
@@ -111,37 +208,39 @@
 
         <div class="carousel" data-carousel>
 
+          <!-- PREVIOUS BUTTON -->
           <button class="arrow-btn"
                   type="button"
                   data-dir="prev"
                   aria-label="Previous crisis">
 
             <svg aria-hidden="true"
-                 width="24" height="24"
+                 width="24"
+                 height="24"
                  viewBox="0 0 24 24"
                  fill="none"
                  stroke="currentColor"
                  stroke-width="2.5"
                  stroke-linecap="round"
                  stroke-linejoin="round">
+
               <path d="M15 18l-6-6 6-6"/>
+
             </svg>
 
           </button>
 
           <div class="carousel-stage">
 
-            <!-- POSTER 1 - NEPAL FLOOD CRISIS -->
+            <!-- POSTER 1: NEPAL -->
             <article class="poster"
                      role="group"
                      aria-roledescription="slide"
                      aria-label="Nepal flood crisis, 1 of 5">
 
               <div class="poster__media art-1"
-                   style="background-image: url('images/nepal%20crisis.jpeg');
-                          background-size: 100% 100%;
-                          background-position: center;
-                          background-repeat: no-repeat;">
+                   role="img"
+                   aria-label="Stand with Nepal flood crisis poster">
 
                 <span class="tag tag--gold poster__region">
                   Asia
@@ -157,13 +256,20 @@
                   Flash Floods &amp; Landslides
                 </p>
 
-                <h2 class="poster__name">Nepal</h2>
+                <h2 class="poster__name">
+                  Nepal
+                </h2>
 
                 <p class="poster__stat">
-                  <span class="poster__number">84,270</span>
+
+                  <span class="poster__number">
+                    84,270
+                  </span>
+
                   <span class="poster__stat-label">
                     people affected
                   </span>
+
                 </p>
 
                 <p class="poster__text">
@@ -195,197 +301,324 @@
 
             </article>
 
-            <!-- POSTER 2 -->
+            <!-- POSTER 2: SUDAN -->
             <article class="poster"
                      role="group"
                      aria-roledescription="slide"
-                     aria-label="Featured crisis 2 of 5">
+                     aria-label="Sudan humanitarian crisis, 2 of 5">
 
-              <div class="poster__media art-2">
-                <span class="placeholder-note">
-                  [Photo of the crisis, with credit]
-                </span>
+              <div class="poster__media art-2 crisis-poster">
+
                 <span class="tag tag--gold poster__region">
-                  [Continent]
+                  Africa
                 </span>
+
                 <span class="poster__num">02</span>
+
+                <span class="poster-slogan">
+                  Humanitarian Crisis
+                </span>
+
+                <h3>
+                  Stand with Sudan
+                </h3>
+
+                <p>
+                  Every family deserves food, safety and shelter.
+                </p>
+
               </div>
 
               <div class="poster__body">
 
-                <p class="poster__type">[Crisis type]</p>
+                <p class="poster__type">
+                  Armed Conflict &amp; Hunger
+                </p>
 
                 <h2 class="poster__name">
-                  <span class="ph">[Country name]</span>
+                  Sudan
                 </h2>
 
                 <p class="poster__stat">
-                  <span class="ph poster__number">[Number]</span>
-                  <span class="poster__stat-label">
-                    [people affected]
+
+                  <span class="poster__number">
+                    33.7M
                   </span>
+
+                  <span class="poster__stat-label">
+                    people needing humanitarian assistance
+                  </span>
+
                 </p>
 
                 <p class="poster__text">
-                  [One or two sentences on what is happening
-                  and who is affected]
+                  Ongoing armed conflict has forced millions of
+                  people to leave their homes. Families face
+                  severe food insecurity, limited healthcare
+                  and shortages of clean drinking water.
+                  Humanitarian assistance is urgently needed.
                 </p>
 
                 <div class="poster__actions">
+
                   <a class="btn btn--coral"
-                     href="how-to-help.html">How to help</a>
+                     href="current-crises.html#crisis-2-help">
+                    How to help
+                  </a>
+
                   <a class="text-link"
-                     href="current-crises.html">Learn more</a>
+                     href="current-crises.html#crisis-2">
+                    Learn more
+                  </a>
+
                 </div>
 
-                <p class="poster__source">[Source and date]</p>
+                <p class="poster__source">
+                  Source: 2026 humanitarian planning estimates
+                </p>
 
               </div>
 
             </article>
 
-            <!-- POSTER 3 -->
+            <!-- POSTER 3: SOUTH SUDAN -->
             <article class="poster"
                      role="group"
                      aria-roledescription="slide"
-                     aria-label="Featured crisis 3 of 5">
+                     aria-label="South Sudan humanitarian crisis, 3 of 5">
 
-              <div class="poster__media art-3">
-                <span class="placeholder-note">
-                  [Photo of the crisis, with credit]
-                </span>
+              <div class="poster__media art-3 crisis-poster">
+
                 <span class="tag tag--gold poster__region">
-                  [Continent]
+                  Africa
                 </span>
+
                 <span class="poster__num">03</span>
+
+                <span class="poster-slogan">
+                  Humanitarian Crisis
+                </span>
+
+                <h3>
+                  Stand with South Sudan
+                </h3>
+
+                <p>
+                  Help communities overcome hunger
+                  and displacement.
+                </p>
+
               </div>
 
               <div class="poster__body">
 
-                <p class="poster__type">[Crisis type]</p>
+                <p class="poster__type">
+                  Displacement &amp; Food Insecurity
+                </p>
 
                 <h2 class="poster__name">
-                  <span class="ph">[Country name]</span>
+                  South Sudan
                 </h2>
 
                 <p class="poster__stat">
-                  <span class="ph poster__number">[Number]</span>
-                  <span class="poster__stat-label">
-                    [people affected]
+
+                  <span class="poster__number">
+                    9.9M
                   </span>
+
+                  <span class="poster__stat-label">
+                    people needing humanitarian assistance
+                  </span>
+
                 </p>
 
                 <p class="poster__text">
-                  [One or two sentences on what is happening
-                  and who is affected]
+                  Conflict, flooding, displacement and economic
+                  hardship have left communities struggling to
+                  access essential resources. Children and
+                  vulnerable families urgently need food,
+                  nutritional support, clean water and healthcare.
                 </p>
 
                 <div class="poster__actions">
+
                   <a class="btn btn--coral"
-                     href="how-to-help.html">How to help</a>
+                     href="current-crises.html#crisis-3-help">
+                    How to help
+                  </a>
+
                   <a class="text-link"
-                     href="current-crises.html">Learn more</a>
+                     href="current-crises.html#crisis-3">
+                    Learn more
+                  </a>
+
                 </div>
 
-                <p class="poster__source">[Source and date]</p>
+                <p class="poster__source">
+                  Source: 2026 humanitarian planning estimates
+                </p>
 
               </div>
 
             </article>
 
-            <!-- POSTER 4 -->
+            <!-- POSTER 4: SOMALIA -->
             <article class="poster"
                      role="group"
                      aria-roledescription="slide"
-                     aria-label="Featured crisis 4 of 5">
+                     aria-label="Somalia humanitarian crisis, 4 of 5">
 
-              <div class="poster__media art-4">
-                <span class="placeholder-note">
-                  [Photo of the crisis, with credit]
-                </span>
+              <div class="poster__media art-4 crisis-poster">
+
                 <span class="tag tag--gold poster__region">
-                  [Continent]
+                  Africa
                 </span>
+
                 <span class="poster__num">04</span>
+
+                <span class="poster-slogan">
+                  Humanitarian Crisis
+                </span>
+
+                <h3>
+                  Stand with Somalia
+                </h3>
+
+                <p>
+                  Food, clean water and hope
+                  for vulnerable communities.
+                </p>
+
               </div>
 
               <div class="poster__body">
 
-                <p class="poster__type">[Crisis type]</p>
+                <p class="poster__type">
+                  Food Insecurity &amp; Climate Shocks
+                </p>
 
                 <h2 class="poster__name">
-                  <span class="ph">[Country name]</span>
+                  Somalia
                 </h2>
 
                 <p class="poster__stat">
-                  <span class="ph poster__number">[Number]</span>
-                  <span class="poster__stat-label">
-                    [people affected]
+
+                  <span class="poster__number">
+                    4.8M
                   </span>
+
+                  <span class="poster__stat-label">
+                    people needing humanitarian assistance
+                  </span>
+
                 </p>
 
                 <p class="poster__text">
-                  [One or two sentences on what is happening
-                  and who is affected]
+                  Repeated droughts, conflict and rising food
+                  prices have placed vulnerable communities
+                  under severe pressure. Families need emergency
+                  food assistance, safe drinking water,
+                  nutritional treatment and healthcare.
                 </p>
 
                 <div class="poster__actions">
+
                   <a class="btn btn--coral"
-                     href="how-to-help.html">How to help</a>
+                     href="current-crises.html#crisis-4-help">
+                    How to help
+                  </a>
+
                   <a class="text-link"
-                     href="current-crises.html">Learn more</a>
+                     href="current-crises.html#crisis-4">
+                    Learn more
+                  </a>
+
                 </div>
 
-                <p class="poster__source">[Source and date]</p>
+                <p class="poster__source">
+                  Source: 2026 humanitarian planning estimates
+                </p>
 
               </div>
 
             </article>
 
-            <!-- POSTER 5 -->
+            <!-- POSTER 5: YEMEN -->
             <article class="poster"
                      role="group"
                      aria-roledescription="slide"
-                     aria-label="Featured crisis 5 of 5">
+                     aria-label="Yemen humanitarian crisis, 5 of 5">
 
-              <div class="poster__media art-5">
-                <span class="placeholder-note">
-                  [Photo of the crisis, with credit]
-                </span>
+              <div class="poster__media art-5 crisis-poster">
+
                 <span class="tag tag--gold poster__region">
-                  [Continent]
+                  Asia
                 </span>
+
                 <span class="poster__num">05</span>
+
+                <span class="poster-slogan">
+                  Humanitarian Crisis
+                </span>
+
+                <h3>
+                  Stand with Yemen
+                </h3>
+
+                <p>
+                  Together, we can support families
+                  facing hunger and hardship.
+                </p>
+
               </div>
 
               <div class="poster__body">
 
-                <p class="poster__type">[Crisis type]</p>
+                <p class="poster__type">
+                  Humanitarian Crisis &amp; Malnutrition
+                </p>
 
                 <h2 class="poster__name">
-                  <span class="ph">[Country name]</span>
+                  Yemen
                 </h2>
 
                 <p class="poster__stat">
-                  <span class="ph poster__number">[Number]</span>
-                  <span class="poster__stat-label">
-                    [people affected]
+
+                  <span class="poster__number">
+                    23.1M
                   </span>
+
+                  <span class="poster__stat-label">
+                    people needing humanitarian assistance
+                  </span>
+
                 </p>
 
                 <p class="poster__text">
-                  [One or two sentences on what is happening
-                  and who is affected]
+                  Years of conflict and economic instability
+                  have damaged essential infrastructure and
+                  restricted access to food, healthcare and
+                  clean water. Children and displaced families
+                  remain particularly vulnerable.
                 </p>
 
                 <div class="poster__actions">
+
                   <a class="btn btn--coral"
-                     href="how-to-help.html">How to help</a>
+                     href="current-crises.html#crisis-5-help">
+                    How to help
+                  </a>
+
                   <a class="text-link"
-                     href="current-crises.html">Learn more</a>
+                     href="current-crises.html#crisis-5">
+                    Learn more
+                  </a>
+
                 </div>
 
-                <p class="poster__source">[Source and date]</p>
+                <p class="poster__source">
+                  Source: 2026 humanitarian planning estimates
+                </p>
 
               </div>
 
@@ -393,26 +626,31 @@
 
           </div>
 
+          <!-- NEXT BUTTON -->
           <button class="arrow-btn"
                   type="button"
                   data-dir="next"
                   aria-label="Next crisis">
 
             <svg aria-hidden="true"
-                 width="24" height="24"
+                 width="24"
+                 height="24"
                  viewBox="0 0 24 24"
                  fill="none"
                  stroke="currentColor"
                  stroke-width="2.5"
                  stroke-linecap="round"
                  stroke-linejoin="round">
+
               <path d="M9 18l6-6-6-6"/>
+
             </svg>
 
           </button>
 
         </div>
 
+        <!-- CAROUSEL CONTROLS -->
         <div class="carousel-controls">
 
           <div class="carousel-dots"
@@ -424,19 +662,23 @@
             01 / 05
           </p>
 
-          <a class="btn btn--ghost" href="current-crises.html">
+          <a class="btn btn--ghost"
+             href="current-crises.html">
 
             See all current crises
 
             <svg aria-hidden="true"
-                 width="18" height="18"
+                 width="18"
+                 height="18"
                  viewBox="0 0 24 24"
                  fill="none"
                  stroke="currentColor"
                  stroke-width="2.2"
                  stroke-linecap="round"
                  stroke-linejoin="round">
+
               <path d="M5 12h14M13 6l6 6-6 6"/>
+
             </svg>
 
           </a>
@@ -448,18 +690,23 @@
     </section>
 
     <!-- GLOBAL STATISTICS -->
-    <section class="section" aria-labelledby="stats-title">
+    <section class="section"
+             aria-labelledby="stats-title">
 
       <div class="container">
 
         <div class="section-head">
 
           <div>
-            <p class="eyebrow">The world in 2026</p>
+
+            <p class="eyebrow">
+              The world in 2026
+            </p>
 
             <h2 class="section-title" id="stats-title">
               The scale of need, in three numbers
             </h2>
+
           </div>
 
           <p class="source-note">
@@ -472,27 +719,48 @@
         <div class="stats-grid">
 
           <div class="stat-card stat-card--teal">
-            <span class="stat-card__bar" aria-hidden="true"></span>
-            <p class="stat-card__num">239M</p>
+
+            <span class="stat-card__bar"
+                  aria-hidden="true"></span>
+
+            <p class="stat-card__num">
+              239M
+            </p>
+
             <p class="stat-card__label">
               people need humanitarian aid and protection
             </p>
+
           </div>
 
           <div class="stat-card stat-card--coral">
-            <span class="stat-card__bar" aria-hidden="true"></span>
-            <p class="stat-card__num">135M</p>
+
+            <span class="stat-card__bar"
+                  aria-hidden="true"></span>
+
+            <p class="stat-card__num">
+              135M
+            </p>
+
             <p class="stat-card__label">
               people aid organizations aim to reach this year
             </p>
+
           </div>
 
           <div class="stat-card stat-card--gold">
-            <span class="stat-card__bar" aria-hidden="true"></span>
-            <p class="stat-card__num">$33B</p>
+
+            <span class="stat-card__bar"
+                  aria-hidden="true"></span>
+
+            <p class="stat-card__num">
+              $33B
+            </p>
+
             <p class="stat-card__label">
               needed to fund the 2026 global response
             </p>
+
           </div>
 
         </div>
@@ -506,14 +774,19 @@
              id="about"
              aria-labelledby="about-title">
 
-      <span class="deco deco--ring" aria-hidden="true"></span>
-      <span class="deco deco--dot" aria-hidden="true"></span>
+      <span class="deco deco--ring"
+            aria-hidden="true"></span>
+
+      <span class="deco deco--dot"
+            aria-hidden="true"></span>
 
       <div class="container about-inner">
 
         <div class="about-intro">
 
-          <p class="eyebrow">About us</p>
+          <p class="eyebrow">
+            About us
+          </p>
 
           <h2 class="section-title" id="about-title">
             Awareness first. Safe giving always.
@@ -530,14 +803,17 @@
             More about the project
 
             <svg aria-hidden="true"
-                 width="18" height="18"
+                 width="18"
+                 height="18"
                  viewBox="0 0 24 24"
                  fill="none"
                  stroke="currentColor"
                  stroke-width="2.2"
                  stroke-linecap="round"
                  stroke-linejoin="round">
+
               <path d="M5 12h14M13 6l6 6-6 6"/>
+
             </svg>
 
           </a>
@@ -546,21 +822,27 @@
 
         <div class="about-cards">
 
+          <!-- OUR GOAL -->
           <div class="info-card">
 
             <span class="icon-circle">
+
               <svg aria-hidden="true"
-                   width="24" height="24"
+                   width="24"
+                   height="24"
                    viewBox="0 0 24 24"
                    fill="none"
                    stroke="currentColor"
                    stroke-width="2"
                    stroke-linecap="round"
                    stroke-linejoin="round">
+
                 <circle cx="12" cy="12" r="9"/>
                 <circle cx="12" cy="12" r="5"/>
                 <circle cx="12" cy="12" r="1.5"/>
+
               </svg>
+
             </span>
 
             <h3>Our goal</h3>
@@ -573,21 +855,25 @@
 
           </div>
 
+          <!-- WHY IT MATTERS -->
           <div class="info-card info-card--coral">
 
             <span class="icon-circle icon-circle--coral">
 
               <svg aria-hidden="true"
-                   width="24" height="24"
+                   width="24"
+                   height="24"
                    viewBox="0 0 24 24"
                    fill="none"
                    stroke="currentColor"
                    stroke-width="2"
                    stroke-linecap="round"
                    stroke-linejoin="round">
+
                 <circle cx="12" cy="12" r="9"/>
                 <path d="M3 12h18"/>
                 <path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/>
+
               </svg>
 
             </span>
@@ -602,20 +888,24 @@
 
           </div>
 
+          <!-- GIVING SAFELY -->
           <div class="info-card info-card--gold">
 
             <span class="icon-circle icon-circle--gold">
 
               <svg aria-hidden="true"
-                   width="24" height="24"
+                   width="24"
+                   height="24"
                    viewBox="0 0 24 24"
                    fill="none"
                    stroke="currentColor"
                    stroke-width="2"
                    stroke-linecap="round"
                    stroke-linejoin="round">
+
                 <path d="M12 3l8 3v6c0 5-3.5 8-8 9c-4.5-1-8-4-8-9V6z"/>
                 <path d="M8.5 12l2.5 2.5l4.5-5"/>
+
               </svg>
 
             </span>
@@ -636,14 +926,17 @@
 
     </section>
 
-    <!-- HOW TO HELP -->
-    <section class="section" aria-labelledby="steps-title">
+    <!-- HOW YOU CAN HELP -->
+    <section class="section"
+             aria-labelledby="steps-title">
 
       <div class="container">
 
         <div class="section-head section-head--center">
 
-          <p class="eyebrow">How you can help</p>
+          <p class="eyebrow">
+            How you can help
+          </p>
 
           <h2 class="section-title" id="steps-title">
             Help in three simple steps
@@ -656,7 +949,9 @@
           <li class="step">
 
             <span class="step__num step__num--teal"
-                  aria-hidden="true">1</span>
+                  aria-hidden="true">
+              1
+            </span>
 
             <h3>Learn the facts</h3>
 
@@ -670,7 +965,9 @@
           <li class="step">
 
             <span class="step__num step__num--coral"
-                  aria-hidden="true">2</span>
+                  aria-hidden="true">
+              2
+            </span>
 
             <h3>Check the organization</h3>
 
@@ -684,7 +981,9 @@
           <li class="step">
 
             <span class="step__num step__num--gold"
-                  aria-hidden="true">3</span>
+                  aria-hidden="true">
+              3
+            </span>
 
             <h3>Give on the official site</h3>
 
@@ -705,14 +1004,17 @@
             Find official ways to help
 
             <svg aria-hidden="true"
-                 width="18" height="18"
+                 width="18"
+                 height="18"
                  viewBox="0 0 24 24"
                  fill="none"
                  stroke="currentColor"
                  stroke-width="2.2"
                  stroke-linecap="round"
                  stroke-linejoin="round">
+
               <path d="M5 12h14M13 6l6 6-6 6"/>
+
             </svg>
 
           </a>
@@ -752,73 +1054,128 @@
 
         </div>
 
-        <nav class="footer-col" aria-labelledby="f-explore">
+        <!-- EXPLORE -->
+        <nav class="footer-col"
+             aria-labelledby="f-explore">
 
-          <h2 id="f-explore">Explore</h2>
+          <h2 id="f-explore">
+            Explore
+          </h2>
 
           <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="current-crises.html">Current Crises</a></li>
-            <li><a href="how-to-help.html">How to Help</a></li>
-            <li><a href="about.html">About Us</a></li>
+
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+
+            <li>
+              <a href="current-crises.html">
+                Current Crises
+              </a>
+            </li>
+
+            <li>
+              <a href="how-to-help.html">
+                How to Help
+              </a>
+            </li>
+
+            <li>
+              <a href="about.html">
+                About Us
+              </a>
+            </li>
+
           </ul>
 
         </nav>
 
-        <nav class="footer-col" aria-labelledby="f-safe">
+        <!-- GIVE SAFELY -->
+        <nav class="footer-col"
+             aria-labelledby="f-safe">
 
-          <h2 id="f-safe">Give safely</h2>
+          <h2 id="f-safe">
+            Give safely
+          </h2>
 
           <ul>
+
             <li>
               <a href="how-to-help.html#checklist">
                 Safe-giving checklist
               </a>
             </li>
+
             <li>
               <a href="how-to-help.html#check-links">
                 How we check links
               </a>
             </li>
+
             <li>
               <a href="how-to-help.html#report">
                 Report a suspicious link
               </a>
             </li>
+
           </ul>
 
         </nav>
 
-        <nav class="footer-col" aria-labelledby="f-sources">
+        <!-- TRUSTED SOURCES -->
+        <nav class="footer-col"
+             aria-labelledby="f-sources">
 
-          <h2 id="f-sources">Trusted sources</h2>
+          <h2 id="f-sources">
+            Trusted sources
+          </h2>
 
           <ul>
 
             <li>
               <a href="https://humanitarianaction.info"
-                 target="_blank" rel="noopener">
+                 target="_blank"
+                 rel="noopener">
                 OCHA Humanitarian Action ↗
               </a>
             </li>
 
             <li>
               <a href="https://reliefweb.int"
-                 target="_blank" rel="noopener">
+                 target="_blank"
+                 rel="noopener">
                 ReliefWeb ↗
               </a>
             </li>
 
             <li>
               <a href="https://crisisrelief.un.org"
-                 target="_blank" rel="noopener">
+                 target="_blank"
+                 rel="noopener">
                 UN Crisis Relief ↗
               </a>
             </li>
 
             <li>
+              <a href="https://www.wfp.org"
+                 target="_blank"
+                 rel="noopener">
+                World Food Programme ↗
+              </a>
+            </li>
+
+            <li>
+              <a href="https://www.unicef.org"
+                 target="_blank"
+                 rel="noopener">
+                UNICEF ↗
+              </a>
+            </li>
+
+            <li>
               <a href="https://consumer.ftc.gov/features/donating-safely-and-avoiding-scams"
-                 target="_blank" rel="noopener">
+                 target="_blank"
+                 rel="noopener">
                 FTC: Donating safely ↗
               </a>
             </li>
@@ -829,36 +1186,43 @@
 
       </div>
 
+      <!-- DISCLAIMER -->
       <div class="footer-notice">
 
         <svg aria-hidden="true"
-             width="22" height="22"
+             width="22"
+             height="22"
              viewBox="0 0 24 24"
              fill="none"
              stroke="currentColor"
              stroke-width="2"
              stroke-linecap="round"
              stroke-linejoin="round">
+
           <path d="M12 3l8 3v6c0 5-3.5 8-8 9c-4.5-1-8-4-8-9V6z"/>
           <path d="M12 8v5"/>
           <path d="M12 16h.01"/>
+
         </svg>
 
         <p>
           <strong>We never collect donations.</strong>
+
           AID-CARE-EVERYWHERE is an independent awareness
           project. It is not a charity and is not affiliated
-          with the organizations it links to. Figures come
-          from OCHA, FAO–WFP and other UN sources, with dates
-          shown next to each one.
+          with the organizations it links to. Humanitarian
+          figures are estimates and may change as new
+          information becomes available.
         </p>
 
       </div>
 
+      <!-- COPYRIGHT -->
       <div class="footer-bottom">
 
         <p>
-          © 2026 AID-CARE-EVERYWHERE · Last updated 11 December 2026
+          © 2026 AID-CARE-EVERYWHERE ·
+          Last updated 11 December 2026
         </p>
 
         <div class="footer-bottom__links">
@@ -867,7 +1231,9 @@
             Contact: [YOUR EMAIL]
           </a>
 
-          <a href="#top">Back to top ↑</a>
+          <a href="#top">
+            Back to top ↑
+          </a>
 
         </div>
 
