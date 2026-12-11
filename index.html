@@ -20,27 +20,45 @@
   <script src="js/script.js" defer></script>
 
   <style>
-    /* Website logo */
+
+    /* WEBSITE LOGO */
+
     .brand__logo,
     .footer-brand__logo {
       display: block;
       width: 80px;
       height: 80px;
-      background-image: url("images/logo.jpeg");
-      background-size: contain;
-      background-position: center;
-      background-repeat: no-repeat;
-      background-color: transparent;
+      background: transparent url("images/logo.jpeg") center / contain no-repeat;
       border: none;
       flex-shrink: 0;
     }
 
-    /* Nepal crisis poster */
+    .brand__logo::before,
+    .brand__logo::after,
+    .footer-brand__logo::before,
+    .footer-brand__logo::after {
+      display: none;
+    }
+
+    /* CONSISTENT POSTER DIMENSIONS */
+
+    .carousel-stage .poster__media {
+      position: relative;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1.9 / 1;
+      flex-shrink: 0;
+      box-sizing: border-box;
+      overflow: hidden;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    /* NEPAL POSTER */
+
     .poster__media.art-1 {
       background-image: url("images/nepal%20crisis.jpeg");
       background-size: 100% 100%;
-      background-position: center;
-      background-repeat: no-repeat;
     }
 
     .bg-layer.art-1 {
@@ -49,73 +67,162 @@
       background-position: center;
     }
 
-    /* Awareness posters */
-    .crisis-poster {
+    /* OTHER COUNTRY POSTER BACKGROUNDS */
+
+    .poster__media.art-2,
+    .bg-layer.art-2 {
+      background: linear-gradient(
+        145deg, #522020, #a34d37, #29201c
+      );
+    }
+
+    .poster__media.art-3,
+    .bg-layer.art-3 {
+      background: linear-gradient(
+        145deg, #183c30, #50774c, #192d24
+      );
+    }
+
+    .poster__media.art-4,
+    .bg-layer.art-4 {
+      background: linear-gradient(
+        145deg, #183b58, #497f9b, #172c40
+      );
+    }
+
+    .poster__media.art-5,
+    .bg-layer.art-5 {
+      background: linear-gradient(
+        145deg, #493125, #ad7951, #35241d
+      );
+    }
+
+    /* FIXED TEXT POSTER CONTENT */
+
+    .poster-art-content {
+      position: absolute;
+      inset: 40px 18px 15px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
+      gap: 8px;
       text-align: center;
-      color: white;
-      padding: 30px;
+      color: #ffffff;
+      z-index: 2;
+      overflow: hidden;
     }
 
-    .crisis-poster h3 {
-      font-size: clamp(30px, 4vw, 55px);
-      font-weight: 800;
-      line-height: 1.1;
-      margin: 15px 0;
+    .poster-art-content .art-label,
+    .poster-art-content .art-title,
+    .poster-art-content .art-description {
+      position: static !important;
+      inset: auto !important;
+      transform: none !important;
+      display: block;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      color: #ffffff;
+      text-align: center;
     }
 
-    .crisis-poster p {
-      font-size: 16px;
-      line-height: 1.6;
-      max-width: 300px;
-    }
-
-    .crisis-poster .poster-slogan {
-      font-size: 12px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
+    .poster-art-content .art-label {
+      font-size: 10px;
       font-weight: 700;
+      letter-spacing: 2px;
+      line-height: 1.3;
+      text-transform: uppercase;
     }
 
-    .poster__media.art-2 {
-      background: linear-gradient(145deg, #522020, #a34d37, #29201c);
+    .poster-art-content .art-title {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(22px, 3vw, 36px);
+      font-weight: 800;
+      line-height: 1.15;
     }
 
-    .poster__media.art-3 {
-      background: linear-gradient(145deg, #183c30, #50774c, #192d24);
+    .poster-art-content .art-description {
+      max-width: 280px;
+      font-size: 12px;
+      line-height: 1.4;
+      font-weight: 500;
     }
 
-    .poster__media.art-4 {
-      background: linear-gradient(145deg, #183b58, #497f9b, #172c40);
+    /* REGION AND NUMBER BADGES */
+
+    .poster__media .poster__region {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      z-index: 5;
     }
 
-    .poster__media.art-5 {
-      background: linear-gradient(145deg, #493125, #ad7951, #35241d);
+    .poster__media .poster__num {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 5;
     }
+
+    /* INFORMATION SECTION */
+
+    .carousel-stage .poster__body {
+      box-sizing: border-box;
+      background-color: #ffffff;
+    }
+
+    .poster__stat-label {
+      font-size: 14px;
+    }
+
+    /* MOBILE RESPONSIVENESS */
 
     @media (max-width: 600px) {
+
       .brand__logo,
       .footer-brand__logo {
         width: 65px;
         height: 65px;
       }
+
+      .poster-art-content {
+        inset: 35px 12px 10px;
+        gap: 5px;
+      }
+
+      .poster-art-content .art-title {
+        font-size: 23px;
+      }
+
+      .poster-art-content .art-description {
+        font-size: 11px;
+      }
+
+      .poster-art-content .art-label {
+        font-size: 9px;
+      }
+
     }
+
   </style>
+
 </head>
 
 <body id="top">
 
-  <a class="skip-link" href="#main">Skip to main content</a>
+  <a class="skip-link" href="#main">
+    Skip to main content
+  </a>
 
   <!-- HEADER -->
+
   <header class="site-header">
 
     <div class="container header-inner">
 
-      <a class="brand" href="index.html"
+      <a class="brand"
+         href="index.html"
          aria-label="AID-CARE-EVERYWHERE, home">
 
         <span class="brand__logo" aria-hidden="true"></span>
@@ -131,7 +238,8 @@
         <ul>
 
           <li>
-            <a class="nav-link" href="index.html"
+            <a class="nav-link"
+               href="index.html"
                aria-current="page">
               Home
             </a>
@@ -165,13 +273,13 @@
 
   <main id="main">
 
-    <!-- FEATURED CRISES -->
+    <!-- FEATURED CRISES CAROUSEL -->
+
     <section class="carousel-section on-dark"
              id="featured"
              aria-roledescription="carousel"
              aria-labelledby="featured-title">
 
-      <!-- CAROUSEL BACKGROUNDS -->
       <div class="carousel-bg" aria-hidden="true">
 
         <div class="bg-layer art-1 is-active"></div>
@@ -209,6 +317,7 @@
         <div class="carousel" data-carousel>
 
           <!-- PREVIOUS BUTTON -->
+
           <button class="arrow-btn"
                   type="button"
                   data-dir="prev"
@@ -232,15 +341,14 @@
 
           <div class="carousel-stage">
 
-            <!-- POSTER 1: NEPAL -->
+            <!-- CARD 1: NEPAL -->
+
             <article class="poster"
                      role="group"
                      aria-roledescription="slide"
                      aria-label="Nepal flood crisis, 1 of 5">
 
-              <div class="poster__media art-1"
-                   role="img"
-                   aria-label="Stand with Nepal flood crisis poster">
+              <div class="poster__media art-1">
 
                 <span class="tag tag--gold poster__region">
                   Asia
@@ -301,13 +409,14 @@
 
             </article>
 
-            <!-- POSTER 2: SUDAN -->
+            <!-- CARD 2: SUDAN -->
+
             <article class="poster"
                      role="group"
                      aria-roledescription="slide"
                      aria-label="Sudan humanitarian crisis, 2 of 5">
 
-              <div class="poster__media art-2 crisis-poster">
+              <div class="poster__media art-2">
 
                 <span class="tag tag--gold poster__region">
                   Africa
@@ -315,17 +424,22 @@
 
                 <span class="poster__num">02</span>
 
-                <span class="poster-slogan">
-                  Humanitarian Crisis
-                </span>
+                <div class="poster-art-content">
 
-                <h3>
-                  Stand with Sudan
-                </h3>
+                  <span class="art-label">
+                    Urgent Humanitarian Appeal
+                  </span>
 
-                <p>
-                  Every family deserves food, safety and shelter.
-                </p>
+                  <span class="art-title">
+                    Stand with Sudan
+                  </span>
+
+                  <span class="art-description">
+                    Every family deserves food,
+                    safety and shelter.
+                  </span>
+
+                </div>
 
               </div>
 
@@ -346,17 +460,16 @@
                   </span>
 
                   <span class="poster__stat-label">
-                    people needing humanitarian assistance
+                    people needing aid
                   </span>
 
                 </p>
 
                 <p class="poster__text">
-                  Ongoing armed conflict has forced millions of
-                  people to leave their homes. Families face
-                  severe food insecurity, limited healthcare
-                  and shortages of clean drinking water.
-                  Humanitarian assistance is urgently needed.
+                  Ongoing armed conflict has displaced millions
+                  of people. Families face severe food insecurity,
+                  shortages of clean water and limited access
+                  to essential healthcare and shelter.
                 </p>
 
                 <div class="poster__actions">
@@ -381,13 +494,14 @@
 
             </article>
 
-            <!-- POSTER 3: SOUTH SUDAN -->
+            <!-- CARD 3: SOUTH SUDAN -->
+
             <article class="poster"
                      role="group"
                      aria-roledescription="slide"
                      aria-label="South Sudan humanitarian crisis, 3 of 5">
 
-              <div class="poster__media art-3 crisis-poster">
+              <div class="poster__media art-3">
 
                 <span class="tag tag--gold poster__region">
                   Africa
@@ -395,25 +509,29 @@
 
                 <span class="poster__num">03</span>
 
-                <span class="poster-slogan">
-                  Humanitarian Crisis
-                </span>
+                <div class="poster-art-content">
 
-                <h3>
-                  Stand with South Sudan
-                </h3>
+                  <span class="art-label">
+                    Urgent Humanitarian Appeal
+                  </span>
 
-                <p>
-                  Help communities overcome hunger
-                  and displacement.
-                </p>
+                  <span class="art-title">
+                    Stand with South Sudan
+                  </span>
+
+                  <span class="art-description">
+                    Help communities overcome hunger
+                    and displacement.
+                  </span>
+
+                </div>
 
               </div>
 
               <div class="poster__body">
 
                 <p class="poster__type">
-                  Displacement &amp; Food Insecurity
+                  Displacement &amp; Hunger
                 </p>
 
                 <h2 class="poster__name">
@@ -427,16 +545,15 @@
                   </span>
 
                   <span class="poster__stat-label">
-                    people needing humanitarian assistance
+                    people needing aid
                   </span>
 
                 </p>
 
                 <p class="poster__text">
-                  Conflict, flooding, displacement and economic
-                  hardship have left communities struggling to
-                  access essential resources. Children and
-                  vulnerable families urgently need food,
+                  Conflict, flooding and economic hardship
+                  have left communities struggling to survive.
+                  Vulnerable families urgently need food,
                   nutritional support, clean water and healthcare.
                 </p>
 
@@ -462,13 +579,14 @@
 
             </article>
 
-            <!-- POSTER 4: SOMALIA -->
+            <!-- CARD 4: SOMALIA -->
+
             <article class="poster"
                      role="group"
                      aria-roledescription="slide"
                      aria-label="Somalia humanitarian crisis, 4 of 5">
 
-              <div class="poster__media art-4 crisis-poster">
+              <div class="poster__media art-4">
 
                 <span class="tag tag--gold poster__region">
                   Africa
@@ -476,18 +594,22 @@
 
                 <span class="poster__num">04</span>
 
-                <span class="poster-slogan">
-                  Humanitarian Crisis
-                </span>
+                <div class="poster-art-content">
 
-                <h3>
-                  Stand with Somalia
-                </h3>
+                  <span class="art-label">
+                    Urgent Humanitarian Appeal
+                  </span>
 
-                <p>
-                  Food, clean water and hope
-                  for vulnerable communities.
-                </p>
+                  <span class="art-title">
+                    Stand with Somalia
+                  </span>
+
+                  <span class="art-description">
+                    Food, clean water and hope
+                    for vulnerable communities.
+                  </span>
+
+                </div>
 
               </div>
 
@@ -508,17 +630,16 @@
                   </span>
 
                   <span class="poster__stat-label">
-                    people needing humanitarian assistance
+                    people needing aid
                   </span>
 
                 </p>
 
                 <p class="poster__text">
                   Repeated droughts, conflict and rising food
-                  prices have placed vulnerable communities
-                  under severe pressure. Families need emergency
-                  food assistance, safe drinking water,
-                  nutritional treatment and healthcare.
+                  prices have placed communities under severe
+                  pressure. Families need emergency food,
+                  clean water and nutritional treatment.
                 </p>
 
                 <div class="poster__actions">
@@ -543,13 +664,14 @@
 
             </article>
 
-            <!-- POSTER 5: YEMEN -->
+            <!-- CARD 5: YEMEN -->
+
             <article class="poster"
                      role="group"
                      aria-roledescription="slide"
                      aria-label="Yemen humanitarian crisis, 5 of 5">
 
-              <div class="poster__media art-5 crisis-poster">
+              <div class="poster__media art-5">
 
                 <span class="tag tag--gold poster__region">
                   Asia
@@ -557,25 +679,29 @@
 
                 <span class="poster__num">05</span>
 
-                <span class="poster-slogan">
-                  Humanitarian Crisis
-                </span>
+                <div class="poster-art-content">
 
-                <h3>
-                  Stand with Yemen
-                </h3>
+                  <span class="art-label">
+                    Urgent Humanitarian Appeal
+                  </span>
 
-                <p>
-                  Together, we can support families
-                  facing hunger and hardship.
-                </p>
+                  <span class="art-title">
+                    Stand with Yemen
+                  </span>
+
+                  <span class="art-description">
+                    Support families facing hunger
+                    and humanitarian hardship.
+                  </span>
+
+                </div>
 
               </div>
 
               <div class="poster__body">
 
                 <p class="poster__type">
-                  Humanitarian Crisis &amp; Malnutrition
+                  Conflict &amp; Malnutrition
                 </p>
 
                 <h2 class="poster__name">
@@ -589,17 +715,16 @@
                   </span>
 
                   <span class="poster__stat-label">
-                    people needing humanitarian assistance
+                    people needing aid
                   </span>
 
                 </p>
 
                 <p class="poster__text">
                   Years of conflict and economic instability
-                  have damaged essential infrastructure and
-                  restricted access to food, healthcare and
-                  clean water. Children and displaced families
-                  remain particularly vulnerable.
+                  have restricted access to food, healthcare
+                  and clean water. Children and displaced
+                  families remain particularly vulnerable.
                 </p>
 
                 <div class="poster__actions">
@@ -627,6 +752,7 @@
           </div>
 
           <!-- NEXT BUTTON -->
+
           <button class="arrow-btn"
                   type="button"
                   data-dir="next"
@@ -651,6 +777,7 @@
         </div>
 
         <!-- CAROUSEL CONTROLS -->
+
         <div class="carousel-controls">
 
           <div class="carousel-dots"
@@ -662,8 +789,7 @@
             01 / 05
           </p>
 
-          <a class="btn btn--ghost"
-             href="current-crises.html">
+          <a class="btn btn--ghost" href="current-crises.html">
 
             See all current crises
 
@@ -690,8 +816,8 @@
     </section>
 
     <!-- GLOBAL STATISTICS -->
-    <section class="section"
-             aria-labelledby="stats-title">
+
+    <section class="section" aria-labelledby="stats-title">
 
       <div class="container">
 
@@ -723,9 +849,7 @@
             <span class="stat-card__bar"
                   aria-hidden="true"></span>
 
-            <p class="stat-card__num">
-              239M
-            </p>
+            <p class="stat-card__num">239M</p>
 
             <p class="stat-card__label">
               people need humanitarian aid and protection
@@ -738,9 +862,7 @@
             <span class="stat-card__bar"
                   aria-hidden="true"></span>
 
-            <p class="stat-card__num">
-              135M
-            </p>
+            <p class="stat-card__num">135M</p>
 
             <p class="stat-card__label">
               people aid organizations aim to reach this year
@@ -753,9 +875,7 @@
             <span class="stat-card__bar"
                   aria-hidden="true"></span>
 
-            <p class="stat-card__num">
-              $33B
-            </p>
+            <p class="stat-card__num">$33B</p>
 
             <p class="stat-card__label">
               needed to fund the 2026 global response
@@ -770,6 +890,7 @@
     </section>
 
     <!-- ABOUT US -->
+
     <section class="about section--tint"
              id="about"
              aria-labelledby="about-title">
@@ -784,9 +905,7 @@
 
         <div class="about-intro">
 
-          <p class="eyebrow">
-            About us
-          </p>
+          <p class="eyebrow">About us</p>
 
           <h2 class="section-title" id="about-title">
             Awareness first. Safe giving always.
@@ -823,6 +942,7 @@
         <div class="about-cards">
 
           <!-- OUR GOAL -->
+
           <div class="info-card">
 
             <span class="icon-circle">
@@ -856,6 +976,7 @@
           </div>
 
           <!-- WHY IT MATTERS -->
+
           <div class="info-card info-card--coral">
 
             <span class="icon-circle icon-circle--coral">
@@ -889,6 +1010,7 @@
           </div>
 
           <!-- GIVING SAFELY -->
+
           <div class="info-card info-card--gold">
 
             <span class="icon-circle icon-circle--gold">
@@ -927,8 +1049,8 @@
     </section>
 
     <!-- HOW YOU CAN HELP -->
-    <section class="section"
-             aria-labelledby="steps-title">
+
+    <section class="section" aria-labelledby="steps-title">
 
       <div class="container">
 
@@ -1028,6 +1150,7 @@
   </main>
 
   <!-- FOOTER -->
+
   <footer class="site-footer on-dark">
 
     <div class="container">
@@ -1055,12 +1178,10 @@
         </div>
 
         <!-- EXPLORE -->
-        <nav class="footer-col"
-             aria-labelledby="f-explore">
 
-          <h2 id="f-explore">
-            Explore
-          </h2>
+        <nav class="footer-col" aria-labelledby="f-explore">
+
+          <h2 id="f-explore">Explore</h2>
 
           <ul>
 
@@ -1091,12 +1212,10 @@
         </nav>
 
         <!-- GIVE SAFELY -->
-        <nav class="footer-col"
-             aria-labelledby="f-safe">
 
-          <h2 id="f-safe">
-            Give safely
-          </h2>
+        <nav class="footer-col" aria-labelledby="f-safe">
+
+          <h2 id="f-safe">Give safely</h2>
 
           <ul>
 
@@ -1123,12 +1242,10 @@
         </nav>
 
         <!-- TRUSTED SOURCES -->
-        <nav class="footer-col"
-             aria-labelledby="f-sources">
 
-          <h2 id="f-sources">
-            Trusted sources
-          </h2>
+        <nav class="footer-col" aria-labelledby="f-sources">
+
+          <h2 id="f-sources">Trusted sources</h2>
 
           <ul>
 
@@ -1187,6 +1304,7 @@
       </div>
 
       <!-- DISCLAIMER -->
+
       <div class="footer-notice">
 
         <svg aria-hidden="true"
@@ -1206,6 +1324,7 @@
         </svg>
 
         <p>
+
           <strong>We never collect donations.</strong>
 
           AID-CARE-EVERYWHERE is an independent awareness
@@ -1213,11 +1332,13 @@
           with the organizations it links to. Humanitarian
           figures are estimates and may change as new
           information becomes available.
+
         </p>
 
       </div>
 
       <!-- COPYRIGHT -->
+
       <div class="footer-bottom">
 
         <p>
