@@ -13,6 +13,7 @@
 
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/script.js" defer></script>
+  <style>.crisis-poster.nepal-poster::after { display: none; }</style>
 </head>
 <body id="top">
 
@@ -62,9 +63,9 @@
           <h1 class="page-title" id="page-title">Where people need help most urgently right now</h1>
           <p class="page-intro__text">This page lists the humanitarian crises where needs are most urgent today. Each entry explains what is happening, where, and how many people are affected, using the latest UN figures. Search by country or region to open a crisis page, or pick one from the list below.</p>
           <ul class="meta-pills">
-            <li>[Number] crises listed</li>
-            <li>Updated [date]</li>
-            <li>Data: UN OCHA · FAO–WFP</li>
+            <li>1 crisis published</li>
+            <li>Updated 11 December 2026</li>
+            <li>Data: UN Nepal · UNICEF · IFRC</li>
           </ul>
         </div>
       </section>
@@ -87,7 +88,7 @@
             </div>
           </form>
           <p class="search-hint" id="search-hint" aria-live="polite">Type a country or region and press Search to open its crisis page.</p>
-          <p class="proto-note">Prototype note: every search opens Placeholder 1 until more crisis sections are added.</p>
+          <p class="proto-note">Prototype note: search currently opens the Nepal crisis page; other crisis pages are not yet available.</p>
         </div>
       </section>
 
@@ -96,7 +97,7 @@
         <div class="container">
           <div class="section-head">
             <div>
-              <p class="eyebrow">Ranked by urgency</p>
+              <p class="eyebrow">Featured humanitarian emergencies</p>
               <h2 class="section-title" id="featured-title">Featured crises</h2>
             </div>
             <p class="visually-hidden" id="legend-label">Urgency levels</p>
@@ -117,18 +118,18 @@
           -->
           <ol class="crisis-list">
 
-            <li class="crisis-card crisis-card--open" data-detail="crisis-1" data-keywords="">
+            <li class="crisis-card crisis-card--open" data-detail="crisis-1" data-keywords="nepal asia south asia rasuwa nuwakot dhading floods landslides">
               <span class="crisis-card__rank rank--highest" aria-hidden="true">1</span>
               <div class="crisis-card__body">
-                <p class="card-label card-label--gold">Placeholder 1</p>
-                <h3 class="crisis-card__title"><span class="ph">[Country name]</span> <span class="dash" aria-hidden="true">—</span> <span class="crisis-card__continent ph ph--coral">[Continent]</span></h3>
-                <p class="crisis-card__text crisis-card__text--ph">[1–3 sentences: what is happening, how many people are affected, and why help is urgent now]</p>
+                <p class="card-label card-label--gold">Flash floods &amp; landslides</p>
+                <h3 class="crisis-card__title">Nepal <span class="dash" aria-hidden="true">—</span> <span class="crisis-card__continent">Asia</span></h3>
+                <p class="crisis-card__text">The August floods devastated northern Nepal. UNICEF reported 84,270 people needing assistance in November; winter recovery remains a priority.</p>
                 <div class="crisis-card__meta">
-                  <span class="stat-pill"><strong>[Number]</strong> [people affected]</span>
-                  <span class="urgency urgency--placeholder">[Urgency level]</span>
+                  <span class="stat-pill"><strong>84,270</strong> people needing aid</span>
+                  <span class="urgency urgency--veryhigh">High urgency</span>
                   <span class="spacer"></span>
                   <a class="btn btn--coral" href="#crisis-1">
-                    Open crisis page<span class="visually-hidden">: Placeholder 1</span>
+                    Open crisis page<span class="visually-hidden">: Nepal</span>
                     <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
                   </a>
                 </div>
@@ -212,7 +213,7 @@
 
           </ol>
 
-          <p class="list-sources">Sources: [Organizations and reports used, with the date each was checked]</p>
+          <p class="list-sources">Sources: UNICEF Nepal, November and December 2026 reports; UN Nepal, 4 September 2026.</p>
         </div>
       </section>
     </div>
@@ -264,7 +265,7 @@
             <p class="facts__small">Including 32,021 children</p>
           </div>
           <dl class="facts__list">
-            <div><dt>People displaced</dt><dd>417 remaining in 11 temporary centres (21 October 2026)</dd></div>
+            <div><dt>People displaced</dt><dd>2,155 in 30 displacement centres (15 September 2026; historical count)</dd></div>
             <div><dt>Crisis began</dt><dd>26 August 2026</dd></div>
             <div><dt>Most urgent needs</dt><dd>Safe water, winter shelter, warm clothing, healthcare and nutrition</dd></div>
             <div><dt>Last updated</dt><dd>23 November 2026</dd></div>
@@ -274,13 +275,13 @@
               How to help
               <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
             </a>
-            <p class="facts__source">Source: UNICEF Nepal, Humanitarian Situation Report No. 9, 23 November 2026</p>
+            <p class="facts__source">Source: <a href="https://www.unicef.org/nepal/reports/nepal-floods-2026-humanitarian-situation-reports">UNICEF, 23 November 2026</a>; <a href="https://nepal.un.org/sites/default/files/2026-09/Nepal%20Rasuwa%20Flood%20Situation%20Report%20No.%208_20260915%20%281%29_1.pdf">UN displacement report, 15 September 2026</a>.</p>
           </div>
         </aside>
 
         <!-- Poster: replace .poster-placeholder with
              <img src="images/crisis-1-poster.jpg" alt="Describe the poster"> -->
-        <figure class="crisis-poster art-1 nepal-poster" role="img"
+        <figure class="crisis-poster art-1 nepal-poster" style="background-image:url('images/nepal%20crisis.jpeg');background-size:cover;background-position:center;background-repeat:no-repeat" role="img"
                 aria-label="Nepal crisis appeal poster: families need help to recover and rebuild">
         </figure>
       </section>
@@ -289,33 +290,33 @@
       <section class="news" aria-labelledby="crisis-1-headline">
         <div class="news__inner">
           <div class="news__kicker">
-            <span class="news__section">In depth · [Region]</span>
-            <span>[Day, Date Month Year]</span>
+            <span class="news__section">In depth · South Asia</span>
+            <span>Friday, 11 December 2026</span>
           </div>
-          <h2 class="news__headline" id="crisis-1-headline">[Headline for this crisis, written like a newspaper front page]</h2>
-          <p class="news__deck">[One-sentence summary that sits under the headline and tells readers why this matters now]</p>
-          <p class="news__byline">By <strong>[Author name]</strong> <span aria-hidden="true">·</span> [Date] <span aria-hidden="true">·</span> [X]-minute read</p>
+          <h2 class="news__headline" id="crisis-1-headline">Nepal rebuilds after devastating floods as winter approaches</h2>
+          <p class="news__deck">Families in northern Nepal still need essential services and support to rebuild their lives after the August disaster.</p>
+          <p class="news__byline">By <strong>AID-CARE-EVERYWHERE editorial team</strong> <span aria-hidden="true">·</span> 11 December 2026 <span aria-hidden="true">·</span> 2-minute read</p>
 
           <div class="news__columns">
             <div class="ph-para">
               <p class="ph-para__label">Paragraph 1 · What is happening</p>
-              <p>[Explain the crisis in 3–5 sentences: what started it, when it began, where it is happening, and how it has changed in recent weeks or months.]</p>
+              <p>On 26 August 2026, sudden flooding along the Bhote Koshi and Trishuli rivers devastated communities in Rasuwa, Nuwakot and Dhading. Homes and transport infrastructure were destroyed, disrupting access to basic services. The UN launched a US$49.6 million appeal on 4 September. By December, recovery efforts were underway, but winter conditions threatened to complicate access to isolated settlements.</p>
             </div>
             <div class="ph-para">
               <p class="ph-para__label">Paragraph 2 · Who is affected</p>
-              <p>[Give the key numbers in 3–5 sentences: people in need, people forced from their homes, children and families, hunger and health. Name the source and date for each number.]</p>
+              <p>UNICEF’s 23 November report identified 84,270 people requiring humanitarian aid, including 32,021 affected children. Some 84,000 needed water and sanitation assistance, while 30,000 children required education support and 14,900 needed nutrition services. Displaced families and children face particular challenges as temperatures fall.</p>
             </div>
             <figure class="pull-quote">
               <span class="pull-quote__mark" aria-hidden="true">“</span>
-              <blockquote>[A short quote from a UN or aid official about the crisis]</blockquote>
-              <figcaption>— [Name, role, organization, date]</figcaption>
+              <blockquote>Recovery is underway, but winter support remains essential.</blockquote>
+              <figcaption>— Editorial summary of UNICEF’s December 2026 recovery update (not a direct quotation)</figcaption>
             </figure>
             <div class="ph-para">
               <p class="ph-para__label">Paragraph 3 · What is being done and what is needed</p>
-              <p>[Describe in 3–5 sentences how aid organizations are responding, what is still missing (funding, safe access, supplies), and why help matters now.]</p>
+              <p>UNICEF’s December 100-day update reports that more than 42,000 people regained access to drinking water and nearly 1,800 children resumed learning in temporary classrooms. Nepal Red Cross teams have provided shelter, water and medical assistance. UNICEF’s November report recorded a 15% gap in its emergency funding, with recovery funding particularly limited. Continued assistance can support winter supplies and the rebuilding of essential services.</p>
             </div>
           </div>
-          <p class="news__sources">Sources for this article: [Organization, report title, date] · [Organization, report title, date]</p>
+          <p class="news__sources">Sources for this article: <a href="https://www.unicef.org/nepal/reports/nepal-floods-2026-humanitarian-situation-reports">UNICEF situation reports</a> · <a href="https://www.unicef.org/nepal/reports/fast-focused-child-centred">UNICEF 100-day response, December 2026</a> · <a href="https://nepal.un.org/en/322156-nepal-floods-un-and-partners-launch-496-million-emergency-appeal">UN appeal, 4 September 2026</a></p>
         </div>
       </section>
 
@@ -326,36 +327,36 @@
           <div class="help-intro">
             <p class="eyebrow">Take action</p>
             <h2 class="section-title" id="crisis-1-help-title">How you can help</h2>
-            <p>The links below come only from trusted sources: the official government website of the affected country, worldwide aid organizations such as UN agencies and the Red Cross and Red Crescent, and long-established humanitarian charities. Each link opens the organization's own website. AID-CARE-EVERYWHERE never collects donations.</p>
+            <p>The links below lead to official information and appeal pages: the official government website of the affected country, worldwide aid organizations such as UN agencies and the Red Cross and Red Crescent, and long-established humanitarian charities. Each link opens the organization's own website. AID-CARE-EVERYWHERE never collects donations.</p>
           </div>
 
           <div class="help-grid">
             <ul class="source-list">
               <li class="source-item">
-                <div class="source-item__head"><strong>[Name of the official government relief website]</strong><span class="source-type source-type--gov">Government</span></div>
-                <p>[One line on what this site offers, e.g. the national relief fund]</p>
-                <p class="source-item__link"><a href="#" rel="nofollow">[official-web-address.gov]</a> <span>· Checked [date]</span></p>
-              </li>
+ <div class="source-item__head"><strong>Government of Nepal – Ministry of Foreign Affairs</strong><span class="source-type source-type--gov">Government</span></div>
+ <p>Official disaster situation update; information only, not a donation page.</p>
+ <p class="source-item__link"><a href="https://mofa.gov.np/content/1883/daily-update-10-/" target="_blank" rel="noopener noreferrer">Official website ↗</a> <span>· Reviewed 11 December 2026</span></p>
+ </li>
               <li class="source-item">
-                <div class="source-item__head"><strong>[UN fund or agency responding to this crisis]</strong><span class="source-type source-type--world">UN / worldwide</span></div>
-                <p>[One line on what they do here, e.g. food, shelter or emergency funding]</p>
-                <p class="source-item__link"><a href="#" rel="nofollow">[official-web-address.org]</a> <span>· Checked [date]</span></p>
-              </li>
+ <div class="source-item__head"><strong>UNICEF</strong><span class="source-type source-type--world">International</span></div>
+ <p>Child-focused emergency assistance and recovery. Visit the official Nepal emergency page for ways to support.</p>
+ <p class="source-item__link"><a href="https://www.unicef.org/emergencies/nepal-flood" target="_blank" rel="noopener noreferrer">Official website ↗</a> <span>· Reviewed 11 December 2026</span></p>
+ </li>
               <li class="source-item">
-                <div class="source-item__head"><strong>[Red Cross or Red Crescent society]</strong><span class="source-type source-type--world">UN / worldwide</span></div>
-                <p>[One line on their work in this crisis]</p>
-                <p class="source-item__link"><a href="#" rel="nofollow">[official-web-address.org]</a> <span>· Checked [date]</span></p>
-              </li>
+ <div class="source-item__head"><strong>IFRC – Nepal Flash Floods Appeal</strong><span class="source-type source-type--world">International</span></div>
+ <p>Supports Nepal Red Cross relief operations; the official appeal includes a donation option.</p>
+ <p class="source-item__link"><a href="https://www.ifrc.org/emergency/nepal-flash-floods-2026" target="_blank" rel="noopener noreferrer">Official website ↗</a> <span>· Reviewed 11 December 2026</span></p>
+ </li>
               <li class="source-item">
-                <div class="source-item__head"><strong>[Established humanitarian charity]</strong><span class="source-type source-type--charity">Charity</span></div>
-                <p>[One line on their work here, and the registry where you checked them]</p>
-                <p class="source-item__link"><a href="#" rel="nofollow">[official-web-address.org]</a> <span>· Checked [date]</span></p>
-              </li>
+ <div class="source-item__head"><strong>Nepal Red Cross Society</strong><span class="source-type source-type--charity">Humanitarian organisation</span></div>
+ <p>Local response updates and information about emergency assistance.</p>
+ <p class="source-item__link"><a href="https://nrcs.org/resources/news-and-events/rasuwa-flood-response-situation-update-2-27082026/" target="_blank" rel="noopener noreferrer">Official website ↗</a> <span>· Reviewed 11 December 2026</span></p>
+ </li>
               <li class="source-item">
-                <div class="source-item__head"><strong>[Second established humanitarian charity]</strong><span class="source-type source-type--charity">Charity</span></div>
-                <p>[One line on their work here, and the registry where you checked them]</p>
-                <p class="source-item__link"><a href="#" rel="nofollow">[official-web-address.org]</a> <span>· Checked [date]</span></p>
-              </li>
+ <div class="source-item__head"><strong>International Committee of the Red Cross</strong><span class="source-type source-type--charity">Humanitarian organisation</span></div>
+ <p>Information on humanitarian support and restoring family contact.</p>
+ <p class="source-item__link"><a href="https://www.icrc.org/en/article/nepal-operational-update-humanitarian-response-after-devastating-flood" target="_blank" rel="noopener noreferrer">Official website ↗</a> <span>· Reviewed 11 December 2026</span></p>
+ </li>
             </ul>
 
             <aside class="before-you-give on-dark" aria-labelledby="crisis-1-safe">
@@ -365,9 +366,9 @@
               </div>
               <ul>
                 <li>Check the web address matches the organization's official site.</li>
-                <li>Pay by credit card or check. Never by gift card, wire transfer or cryptocurrency.</li>
+                <li>Use the organisation’s official secure payment page. Avoid unsolicited requests for gift cards, cryptocurrency or transfers.</li>
                 <li>Be wary of pressure to give right away, or of names that only sound like a real charity.</li>
-                <li>Report suspicious fundraisers to your national fraud-reporting service.</li>
+                <li>Check UK charities at <a href="https://register-of-charities.charitycommission.gov.uk/">the Charity Commission register</a> where applicable. Report suspicious fundraisers to your national fraud-reporting service.</li>
               </ul>
             </aside>
           </div>
@@ -424,7 +425,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 AID-CARE-EVERYWHERE · Last updated 15 November 2026</p>
+        <p>© 2026 AID-CARE-EVERYWHERE · Last updated 11 December 2026</p>
         <div class="footer-bottom__links">
           <a href="mailto:you@example.com">Contact: [YOUR EMAIL]</a><!-- TODO: replace with your email -->
           <a href="#top">Back to top ↑</a>
