@@ -1958,3 +1958,18 @@ img.team-card__photo { border: 0; }   /* real photos don't need the dashed outli
 .crisis-poster.nepal-poster::after {
   display: none;
 }
+
+/* Website logo - shared header and footer */
+.brand__logo,
+.footer-brand__logo {
+  display: block;
+  width: 80px;
+  height: 80px;
+  background-image: url("../images/logo.jpeg");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: transparent;
+  border: none;
+  flex-shrink: 0;
+}
